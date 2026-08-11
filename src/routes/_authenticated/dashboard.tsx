@@ -92,6 +92,7 @@ function DashboardPage() {
           <button
             type="button"
             onClick={handleSignOut}
+            aria-label={t("signOut")}
             className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-2xl border-2 border-input bg-card px-4 text-base font-semibold text-foreground transition-colors hover:bg-secondary focus-visible:ring-4 focus-visible:ring-ring/40 focus-visible:outline-none"
           >
             <LogOut className="size-5 shrink-0" aria-hidden="true" />
